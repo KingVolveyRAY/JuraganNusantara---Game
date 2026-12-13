@@ -97,7 +97,7 @@ Seluruh aset media tersimpan rapi di folder [`media-showcase/`](./media-showcase
     <td align="center" width="33%">
       <img src="./media-showcase/images/hero-portrait/juragan-nusantara-portrait-9x16.png" alt="Hero Portrait Showcase" width="175" /><br />
       <b>Showcase Portrait (9:16)</b><br />
-      <sub>Pengenalan Aplikasi & Maskot</sub>
+      <sub>Tampilan Native di POCO F8 Pro</sub>
     </td>
     <td align="center" width="33%">
       <img src="./media-showcase/images/ig-tiktok-features/02-karakter-fabel-dedemit.png" alt="Karakter Fabel & Dedemit" width="175" /><br />
