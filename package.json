@@ -1,0 +1,52 @@
+{
+  "name": "juragan-nusantara",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Juragan Nusantara - Game Board 3D Low-Poly Multiplayer bertema Indonesia untuk Android & Web",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "tsx watch server/index.ts",
+    "build:client": "tsc --noEmit && vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build": "npm run build:client && npm run build:server",
+    "start": "node dist-server/index.js",
+    "db:migrate": "tsx server/migrate.ts",
+    "test": "vitest run",
+    "android:sync": "npm run build:client && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3",
+    "@neon/config": "latest",
+    "@neon/env": "^2.1.23",
+    "@phosphor-icons/react": "^2.1.10",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.11",
+    "motion": "^12.23.22",
+    "pg": "^8.16.3",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/cli": "^7.4.3",
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.5.2",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.1.1",
+    "@types/react-dom": "^19.1.1",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^5.0.3",
+    "tailwindcss": "^4.1.13",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vitest": "^3.2.4"
+  }
+}

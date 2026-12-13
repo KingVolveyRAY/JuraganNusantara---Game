@@ -1,0 +1,28 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-server/
+*.tsbuildinfo
+
+# Secrets & Neon local files (NEVER commit credentials)
+.env
+.env.local
+.env.*.local
+.neon
+
+# Android build caches & local SDK paths
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+*.hprof
+
+# Temporary video/media work files & OS clutter
+media-showcase/work/
+brag-output*/work/
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

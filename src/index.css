@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Mandatory Lenis + GSAP scroll guardrail: keep html & body natively scrollable */
+html,
+body {
+  scroll-behavior: auto !important;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-ocean: #0e3b43;
+  --color-ocean-light: #145963;
+  --color-gold: #d99b26;
+  --color-gold-bright: #f3c45b;
+  --color-terracotta: #c8432e;
+  --color-jade: #19a974;
+
+  --surface-bg: #fbf7ee;
+  --surface-card: #ffffff;
+  --surface-elevated: #f3ecdc;
+  --surface-border: #dfd5be;
+  --text-primary: #142224;
+  --text-secondary: #41595d;
+
+  --shadow-card: 0 10px 28px -12px rgba(14, 59, 67, 0.16), 0 2px 6px rgba(14, 59, 67, 0.06);
+  --shadow-raised: 0 18px 40px -14px rgba(14, 59, 67, 0.24);
+  --font-display: 'Bricolage Grotesque', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.dark {
+  --surface-bg: #0b1a1e;
+  --surface-card: #132a30;
+  --surface-elevated: #1b3940;
+  --surface-border: #254a53;
+  --text-primary: #f5f1e6;
+  --text-secondary: #b4c8cc;
+
+  --shadow-card: 0 12px 30px -12px rgba(0, 0, 0, 0.5), 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-raised: 0 22px 48px -14px rgba(0, 0, 0, 0.65);
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+#app-shell {
+  overflow-x: clip;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Visible accessible focus ring (R-32) */
+:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Intentional golden prestige shimmer for primary CTAs and Legendary/Mythic badges */
+@keyframes gold-shimmer {
+  0% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-20deg);
+  }
+}
+
+.shimmer-cta {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-cta::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(255, 244, 210, 0.42), transparent);
+  transform: translateX(-120%) skewX(-20deg);
+  animation: gold-shimmer 3.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Subtle floating bob for mascot badge (GPU transform only) */
+@keyframes gentle-bob {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.mascot-bob {
+  animation: gentle-bob 3.6s ease-in-out infinite;
+}
+
+/* Kawung Nusantara geometric divider motif */
+.kawung-strip {
+  height: 10px;
+  background-image: radial-gradient(circle at 10px 5px, rgba(217, 155, 38, 0.35) 2.5px, transparent 2.8px),
+    radial-gradient(circle at 20px 5px, rgba(25, 169, 116, 0.28) 2px, transparent 2.3px);
+  background-size: 28px 10px;
+}
+
+/* Tactile faceted surface */
+.jn-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--surface-border);
+  box-shadow: var(--shadow-card);
+}
+
+.jn-elevated {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--surface-border);
+}
+
+/* Non-transform transition helper to never fight Motion / GSAP */
+.jn-color-transition {
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer-cta::after,
+  .mascot-bob {
+    animation: none !important;
+  }
+}
