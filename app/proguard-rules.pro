@@ -15,3 +15,6 @@
     kotlinx.serialization.KSerializer serializer(...);
 }
 -keep class id.juragannusantara.app.data.** { *; }
+-keepclassmembers class * extends androidx.lifecycle.AndroidViewModel {
+    public <init>(android.app.Application);
+}

@@ -8,12 +8,12 @@
 
 <br />
 
-[![Download Android APK](https://img.shields.io/badge/Unduh_Android_APK-v1.0.0_(Release_Signed)-19A974?style=for-the-badge&logo=android&logoColor=white)](./releases/JuraganNusantara-v1.0.0.apk)
+[![Download Android APK](https://img.shields.io/badge/Unduh_Android_APK-v1.0.1_(Release_Signed)-19A974?style=for-the-badge&logo=android&logoColor=white)](./releases/JuraganNusantara-v1.0.1.apk)
 [![Pure Kotlin](https://img.shields.io/badge/100%25_Native-Kotlin_+_Jetpack_Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](#tech-stacks--arsitektur)
-[![Android Support](https://img.shields.io/badge/Support-Android_7.0%2B_(API_24--36)-3DDC84?style=for-the-badge&logo=android&logoColor=0B1A1E)](#cara-instal-di-hp-android-apk)
+[![Android Support](https://img.shields.io/badge/Support-Android_7.0--17_(16KB_Aligned)-3DDC84?style=for-the-badge&logo=android&logoColor=0B1A1E)](#cara-instal-di-hp-android-apk)
 [![Neon Postgres](https://img.shields.io/badge/Cloud_DB-Neon_Lakebase_Postgres-0E3B43?style=for-the-badge&logo=postgresql&logoColor=00E599)](#arsitektur-cloud-neon-postgres)
 
-**[Unduh Langsung Android APK (`releases/JuraganNusantara-v1.0.0.apk`)](./releases/JuraganNusantara-v1.0.0.apk)** ·
+**[Unduh Langsung Android APK (`releases/JuraganNusantara-v1.0.1.apk`)](./releases/JuraganNusantara-v1.0.1.apk)** ·
 **[Baca PRD v1.0](./PRD%20%E2%80%94%20Juragan%20Nusantara%20(Game%20Board%20Indonesia).md)** ·
 **[Desain (`docs/DESIGN.md`)](./docs/DESIGN.md)** ·
 **[Video & Poster Promosi (`media-showcase/`)](./media-showcase/)**
@@ -24,7 +24,7 @@
 
 ## Tentang Juragan Nusantara
 
-**Juragan Nusantara** adalah game papan properti **3D low-poly murni Android (Kotlin + Jetpack Compose)** tanpa WebView, dirancang ringan agar lancar di berbagai HP Android mulai Android 7.0 (API 24) hingga Android 16 (API 36).
+**Juragan Nusantara** adalah game papan properti **3D low-poly murni Android (Kotlin + Jetpack Compose)** tanpa WebView, dirancang ringan agar lancar di berbagai HP Android mulai Android 7.0 (API 24) hingga Android 17 (16 KB page-size aligned).
 
 Mulai pertandingan dengan **saldo awal Rp 1.500.000**, lempar dadu 3D, bangun Warung hingga Landmark Monas, Pura Bali, dan Jam Gadang, main **berempat (Mabar Lokal / Room Online Kode WhatsApp)** atau **grinding lawan Bot AI 3 level** untuk mengoleksi **12 karakter Nusantara, Fabel Indonesia & Dedemit kocak**, serta **12 tema papan dari Gratis sampai Mythic**!
 
@@ -117,9 +117,9 @@ Seluruh aset media tersimpan rapi di folder [`media-showcase/`](./media-showcase
 
 ## Cara Instal di HP Android (.APK)
 
-1. Unduh file Release APK yang sudah ditandatangani (V1+V2+V3): **[`releases/JuraganNusantara-v1.0.0.apk`](./releases/JuraganNusantara-v1.0.0.apk)**.
-2. Tap file `.apk` di HP Android, izinkan *"Instal aplikasi dari sumber ini"* jika diminta.
-3. Buka **Juragan Nusantara** (ikon Si Cili). Langsung bisa dimainkan di Android 7.0 sampai Android 16 secara offline maupun online!
+1. Unduh file Release APK yang sudah ditandatangani (V2+V3, 16 KB aligned): **[`releases/JuraganNusantara-v1.0.1.apk`](./releases/JuraganNusantara-v1.0.1.apk)**.
+2. Tap file `.apk` di HP Android, izinkan *"Instal aplikasi dari sumber ini"* jika diminta (jika pernah menginstal v1.0.0, cukup pilih **Perbarui / Update**).
+3. Buka **Juragan Nusantara** (ikon Si Cili langsung muncul di layar utama & app drawer). Lancar dimainkan di Android 7.0 sampai Android 17 secara offline maupun online!
 
 ---
 
@@ -157,7 +157,7 @@ JuraganNusantara - Game/
 │   └── src/test/                                       # Kotlin JUnit Tests
 ├── backend/index.ts                                    # Serverless Neon Function API (Hono + pg Pool)
 ├── neon.ts                                             # Neon Infrastructure-as-Code config
-├── releases/JuraganNusantara-v1.0.0.apk                # Release Signed Android APK siap instal
+├── releases/JuraganNusantara-v1.0.1.apk                # Release Signed Android APK siap instal (Android 7.0 - 17)
 ├── media-showcase/                                     # Maskot, Showcase Landscape/Portrait, 4 Kartu IG/TikTok & 3 Video MP4
 ├── docs/                                               # DESIGN.md & ARCHITECTURE.md
 └── PRD — Juragan Nusantara (Game Board Indonesia).md   # PRD v1.0 Lengkap
