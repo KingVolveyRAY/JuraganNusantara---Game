@@ -1,44 +1,20 @@
-# ARCHITECTURE: Juragan Nusantara
+# ARCHITECTURE: Juragan Nusantara (Pure Kotlin Android)
 
-## High-Level System Design
+## High-Level Native Architecture
 
-Juragan Nusantara is structured as a single cohesive TypeScript workspace delivering:
-1. **Interactive 3D Low-Poly Game Client (`src/`)**: React 19 + TypeScript + Tailwind CSS v4 + Three.js WebGL 3D Low-Poly Board Engine + Lenis Smooth Scroll + GSAP ScrollTrigger + Motion micro-interactions.
-2. **Authoritative Economy & Mabar API (`server/`)**: Node.js + Express + TypeScript wired to **Neon Lakebase Postgres** (`ap-southeast-1`) using `pg.Pool` for pooled runtime queries and direct `DATABASE_URL_UNPOOLED` for schema migrations.
-3. **Installable Android Application (`android/`, `releases/`)**: Capacitor Android wrapper compiling the full 3D WebGL bundle into a standalone `.apk` that supports offline Vs Bot & 4-Player Local Mabar out of the box and syncs online progress to Neon Postgres.
+Juragan Nusantara is built as a **100% pure native Android application in Kotlin + Jetpack Compose** (zero WebView, zero web wrappers), paired with a serverless **Neon Function** API running next to **Neon Lakebase Postgres** in Singapore (`aws-ap-southeast-1`):
 
-## Folder Organization
-
-```text
-.
-├── PRD — Juragan Nusantara (Game Board Indonesia).md   # Finalized v1.0 Product Requirements
-├── docs/
-│   ├── DESIGN.md                                       # Visual identity, tokens, antislop dials
-│   └── ARCHITECTURE.md                                 # Technical & database architecture
-├── src/
-│   ├── data/                                           # Board tiles (32), Characters (12), Themes (12), Cards (15)
-│   ├── engine/                                         # Pure game state machine + Bot AI + Vitest unit tests
-│   ├── components/
-│   │   ├── three/                                      # Three.js 3D Low-Poly Diorama & 32-Tile Board
-│   │   ├── motion/                                     # Lenis unified ticker + GSAP SplitWordTitle
-│   │   ├── game/                                       # Playable GameArena, 4P LobbyModal, MascotAssistant
-│   │   └── sections/                                   # Navbar, Hero, Roster, ThemeVault, Rooms/Leaderboard, Footer
-│   └── lib/                                            # Typed Neon API client with offline APK fallback
-├── server/                                             # Express REST API, pg Pool, SQL migrations, authoritative pricing
-├── android/                                            # Capacitor Gradle Android project
-├── releases/                                           # Built installable Android .apk artifact
-├── media-showcase/                                     # Cleanly organized generated marketing assets
-│   ├── mascot/                                         # Official 3D low-poly mascot Si Cili (main + transparent)
-│   ├── images/
-│   │   ├── hero-landscape/                             # 16:9 hero showcase
-│   │   ├── hero-portrait/                              # 9:16 mobile hero showcase
-│   │   └── ig-tiktok-features/                         # 9:16 IG/TikTok feature cards
-│   └── videos/                                         # 3 promo MP4 videos with Indonesian male voiceover + posters
-└── neon.ts                                             # Neon Infrastructure-as-Code branch policy
-```
+1. **Pure Kotlin Android App (`app/`)**:
+   - **UI & Motion**: Jetpack Compose (Material 3) with dynamic Light/Dark Nusantara Royal theming, animated golden shimmer CTAs (`rememberGoldenShimmerBrush`), word-by-word spring headlines (`SplitWordHeadline`), and native Android haptic feedback.
+   - **Native 3D Low-Poly Engine (`ui/canvas3d/LowPoly3DEngine.kt`)**: Hardware-accelerated 3D isometric projection & flat-shaded polygon renderer built directly on Compose `Canvas`, supporting 360-degree touch orbit, zoom, tap-to-inspect tiles, 3D growing landmarks (Warung -> Rumah Adat -> Vila -> Landmark), 12 distinct 3D character pawn silhouettes with parabolic hops, bouncing 3D dice, animated ocean waves, and theme particles at 60-120 FPS even on low-end Android phones (API 24+ / Android 7.0+).
+   - **Game Engine (`engine/GameEngine.kt`)**: Pure Kotlin immutable state machine + 3-level Bot AI + JUnit test suite (`app/src/test/`).
+   - **Offline-First Storage (`data/ProfileStore.kt`)**: Jetpack DataStore Preferences persists wallet, unlocks, power-up levels, and dark mode natively on-device so Vs Bot & Mabar Lokal 4P work without internet.
+2. **Serverless Cloud Backend (`backend/index.ts` + `neon.ts`)**:
+   - Deployed directly on **Neon Functions** (`aws-ap-southeast-1`), automatically injecting `DATABASE_URL` into a module-scope `pg.Pool` (`attachDatabasePool`).
+   - Exposes HTTPS endpoints consumed natively by Kotlin `NeonApiClient.kt` (`HttpsURLConnection` + `kotlinx.serialization.json`) with zero database credentials shipped inside the APK.
 
 ## Database Schema (Neon Lakebase Postgres)
 
-- **`players`**: Stores player handle, Coin & Diamond wallet, XP, Level, Wins, active character & theme, unlocked character/theme JSONB lists, and character power-up levels (1-5).
-- **`matches`**: Immutable match ledger capturing mode, theme, character, bot difficulty, placement (1-4), win reason, net worth, and server-validated Coin/Diamond/XP grinding rewards.
-- **`rooms`**: Live online Mabar rooms with 6-character invite codes, host details, theme, max 4 players, and waiting status.
+- **`players`**: Player profile, Koin & Diamond wallet, XP, Level, Wins, active character/theme, unlocked lists, and power-up levels (1-5).
+- **`matches`**: Authoritative match ledger validating Rank 1-4 grinding rewards and multipliers.
+- **`rooms`**: Live online Mabar rooms with 6-character codes, host details, theme, and player slots (max 4).

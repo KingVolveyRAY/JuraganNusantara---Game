@@ -2,20 +2,20 @@
 
 # Juragan Nusantara
 
-### Game Papan 3D Low-Poly Multiplayer Bertema Kepulauan Indonesia (Android .APK & Web)
+### Game Papan 3D Low-Poly Multiplayer Asli Indonesia (100% Native Kotlin Android .APK)
 
-<img src="./media-showcase/images/hero-landscape/juragan-nusantara-landscape-16x9.png" alt="Juragan Nusantara 3D Low-Poly Showcase" width="100%" />
+<img src="./media-showcase/images/hero-landscape/juragan-nusantara-landscape-16x9.png" alt="Juragan Nusantara 3D Low-Poly Android Game Showcase" width="100%" />
 
 <br />
 
-[![Android APK](https://img.shields.io/badge/Android_APK-v1.0.0_(Siap_Instal)-19A974?style=for-the-badge&logo=android&logoColor=white)](./releases/JuraganNusantara-v1.0.0.apk)
-[![Gratis Dimainkan](https://img.shields.io/badge/Gratis_100%25-Tanpa_Pay--to--Win-D99B26?style=for-the-badge&logo=gamepad&logoColor=142224)](#ekonomi-grinding-koin--diamond)
-[![Neon Postgres](https://img.shields.io/badge/Database-Neon_Lakebase_Postgres-0E3B43?style=for-the-badge&logo=postgresql&logoColor=00E599)](#arsitektur--database-neon-postgres)
-[![3D Low-Poly](https://img.shields.io/badge/Visual-3D_Low--Poly_Three.js-C8432E?style=for-the-badge&logo=threedotjs&logoColor=white)](#fitur-unggulan)
+[![Download Android APK](https://img.shields.io/badge/Unduh_Android_APK-v1.0.0_(Release_Signed)-19A974?style=for-the-badge&logo=android&logoColor=white)](./releases/JuraganNusantara-v1.0.0.apk)
+[![Pure Kotlin](https://img.shields.io/badge/100%25_Native-Kotlin_+_Jetpack_Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](#tech-stacks--arsitektur)
+[![Android Support](https://img.shields.io/badge/Support-Android_7.0%2B_(API_24--36)-3DDC84?style=for-the-badge&logo=android&logoColor=0B1A1E)](#cara-instal-di-hp-android-apk)
+[![Neon Postgres](https://img.shields.io/badge/Cloud_DB-Neon_Lakebase_Postgres-0E3B43?style=for-the-badge&logo=postgresql&logoColor=00E599)](#arsitektur-cloud-neon-postgres)
 
-**[Unduh Android APK Langsung (`releases/JuraganNusantara-v1.0.0.apk`)](./releases/JuraganNusantara-v1.0.0.apk)** ·
+**[Unduh Langsung Android APK (`releases/JuraganNusantara-v1.0.0.apk`)](./releases/JuraganNusantara-v1.0.0.apk)** ·
 **[Baca PRD v1.0](./PRD%20%E2%80%94%20Juragan%20Nusantara%20(Game%20Board%20Indonesia).md)** ·
-**[Panduan Desain (`docs/DESIGN.md`)](./docs/DESIGN.md)** ·
+**[Desain (`docs/DESIGN.md`)](./docs/DESIGN.md)** ·
 **[Video & Poster Promosi (`media-showcase/`)](./media-showcase/)**
 
 </div>
@@ -24,9 +24,9 @@
 
 ## Tentang Juragan Nusantara
 
-**Juragan Nusantara** adalah game papan properti 3D low-poly untuk **Android (.apk)** dan **Web Interaktif** yang berakar pada kekayaan budaya, kepulauan, cerita fabel, dan folklor Indonesia.
+**Juragan Nusantara** adalah game papan properti **3D low-poly murni Android (Kotlin + Jetpack Compose)** tanpa WebView, dirancang ringan agar lancar di berbagai HP Android mulai Android 7.0 (API 24) hingga Android 16 (API 36).
 
-Bermain bersama **2 sampai 4 pemain** (Mabar Lokal berempat, Room Pribadi Online dengan kode & tautan WhatsApp, atau melawan **Bot AI 3 level**), setiap pemain memulai pertandingan dengan **saldo awal Rp 1.500.000** untuk membeli wilayah dari Sabang sampai Merauke, membangun Warung hingga Landmark Monas, Pura Bali, dan Jam Gadang, lalu meraih **Juara 1 sampai 4** untuk melakukan grinding Koin & Diamond!
+Mulai pertandingan dengan **saldo awal Rp 1.500.000**, lempar dadu 3D, bangun Warung hingga Landmark Monas, Pura Bali, dan Jam Gadang, main **berempat (Mabar Lokal / Room Online Kode WhatsApp)** atau **grinding lawan Bot AI 3 level** untuk mengoleksi **12 karakter Nusantara, Fabel Indonesia & Dedemit kocak**, serta **12 tema papan dari Gratis sampai Mythic**!
 
 ---
 
@@ -34,89 +34,73 @@ Bermain bersama **2 sampai 4 pemain** (Mabar Lokal berempat, Room Pribadi Online
 
 <div align="center">
 
-### Frontend, 3D Low-Poly & Motion Engineering
-![React 19](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js_WebGL-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP_+_ScrollTrigger-88CE02?style=for-the-badge&logo=greensock&logoColor=000000)
-![Motion](https://img.shields.io/badge/Motion_React-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Lenis](https://img.shields.io/badge/Lenis_Smooth_Scroll-0E3B43?style=for-the-badge&logo=javascript&logoColor=F3C45B)
+### Native Android Application (100% Kotlin)
+![Kotlin](https://img.shields.io/badge/Kotlin_2.1-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Material 3](https://img.shields.io/badge/Material_Design_3-0E3B43?style=for-the-badge&logo=materialdesign&logoColor=F3C45B)
+![Android](https://img.shields.io/badge/Android_API_24--36-3DDC84?style=for-the-badge&logo=android&logoColor=0B1A1E)
+![Coroutines](https://img.shields.io/badge/Kotlin_Coroutines_+_Flow-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle_8.14_KTS-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit_4-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
-### Backend, Cloud Database, Android APK & Testing
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express_5-142224?style=for-the-badge&logo=express&logoColor=white)
-![Neon](https://img.shields.io/badge/Neon_Postgres-00E599?style=for-the-badge&logo=postgresql&logoColor=0B1A1E)
-![Capacitor](https://img.shields.io/badge/Capacitor_Android-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
-![Android](https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=0B1A1E)
-![Gradle](https://img.shields.io/badge/Gradle_8.14-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+### Serverless Cloud Backend & Database
+![Neon](https://img.shields.io/badge/Neon_Lakebase_Postgres-00E599?style=for-the-badge&logo=postgresql&logoColor=0B1A1E)
+![Neon Functions](https://img.shields.io/badge/Neon_Functions_(SG)-0E3B43?style=for-the-badge&logo=serverless&logoColor=00E599)
+![Hono](https://img.shields.io/badge/Hono_Edge_API-E36002?style=for-the-badge&logo=hono&logoColor=white)
 
 </div>
 
 | Lapisan | Teknologi | Peran Utama |
 | --- | --- | --- |
-| **3D Low-Poly Engine** | `Three.js` (WebGL) | Diorama Nusantara interaktif, papan 32 petak 3D, bangunan bertumbuh, 12 siluet pion unik, dadu 3D berputar, ombak & partikel tema |
-| **Motion & Smooth Scroll** | `Lenis` + `GSAP ScrollTrigger` + `Motion` | Unified GSAP ticker untuk Lenis (auto-nonaktif pada `prefers-reduced-motion`), judul muncul per kata (`SplitWordTitle`), spring card hover & tab `layoutId` |
-| **UI & Ikonografi** | `React 19` + `Tailwind CSS v4` + `Phosphor Icons` | Mode Terang (Kertas Lontar) & Mode Gelap (Malam Keraton), responsif HP Android hingga Desktop |
-| **Backend & Cloud DB** | `Express 5` + `pg` Pool + **Neon Lakebase Postgres** | Validasi ekonomi anti-cheat di server, profil pemain, dompet Koin/Diamond, riwayat match, Room Mabar Online, dan Papan Peringkat real-time |
-| **Android Packaging** | `Capacitor` + `Gradle 8.14` + Android SDK 36 | Kompilasi langsung menjadi file `JuraganNusantara-v1.0.0.apk` siap pasang di HP Android dengan ikon maskot Si Cili |
+| **Native Android UI** | `Kotlin 2.1` + `Jetpack Compose` + `Material 3` | 5 layar native (Beranda, Arena 3D, Karakter, Tema, Mabar), Mode Terang & Gelap, animasi spring, shimmer CTA & haptic |
+| **Native 3D Low-Poly Engine** | `Compose Canvas` (`LowPoly3DEngine.kt`) | Proyeksi kamera 3D penuh (orbit 360 derajat, zoom, tap petak), bangunan 3D bertumbuh, 12 pion karakter beranimasi lompat, dadu 3D, ombak & partikel tema |
+| **Offline-First Persistence** | `Jetpack DataStore Preferences` + `kotlinx.serialization` | Profil, dompet Koin/Diamond, koleksi karakter/tema tersimpan aman lokal sehingga Vs Bot & Mabar Lokal lancar tanpa internet |
+| **Cloud Backend & Database** | **Neon Lakebase Postgres** + **Neon Functions** (`aws-ap-southeast-1`) | API HTTPS serverless tanpa menyimpan password DB di APK: sinkron profil, validasi hadiah match, Room Mabar Online, & Papan Peringkat Global |
+| **Build & Security** | `Gradle 8.14` + `AGP 8.10` + `R8` + Signing V1/V2/V3 | Release APK terkompresi & terverifikasi `apksigner` agar langsung terbuka mulus di segala merek HP Android |
 
 ---
 
-## Fitur Unggulan
+## Fitur Utama di Aplikasi Android
 
-### 1. Papan 3D Low-Poly Hidup & Mode Mabar Berempat
-- **Saldo Awal Rp 1.500.000**: Ritme beli tanah, upgrade Warung -> Rumah Adat -> Vila -> Landmark, Ambil Alih properti lawan, Pos Ronda, Pot Gotong Royong, Tol Laut, dan Festival sewa x2.
-- **3 Mode Lengkap**:
-  - **Vs Bot AI (Grinding)**: 1 pemain melawan 1 sampai 3 Bot (Mudah, Sedang, Jago) dengan pengali hadiah hingga **1,35x**.
-  - **Mabar Lokal (2 sampai 4 Pemain)**: Main bergantian di satu layar HP atau laptop tanpa internet.
-  - **Room Pribadi Online (Neon Cloud)**: Buat kode room 6 karakter & bagikan undangan satu klik lewat **WhatsApp**.
-
-### 2. 12 Karakter Playable: Nusantara, Fabel Indonesia & Dedemit Kocak
-Setiap karakter punya **1 Pasif**, **1 Skill Aktif ber-cooldown**, dan bisa di-upgrade dari **Level 1 sampai Level 5** memakai Koin & Diamond hasil main:
-
-| Faksi | Karakter |
-| --- | --- |
-| **Fabel Indonesia** | **Si Cili (Kancil Juragan - Maskot)**, Lutung Kasarung, Garuda Saka, Timun Mas |
-| **Dedemit Nusantara (Lucu & Ramah Semua Umur)** | **Bang Poci (Pocong Kocak)**, Neng Melati (Kuntilanak Wangi), Yul Juragan (Tuyul Pemburu Koin), Mbah Gendru (Penjaga Beringin) |
-| **Pahlawan Nusantara** | Aji (Pedagang Pasar), Laras (Penari Keraton), Daeng (Pelaut Pinisi), Kirana (Pemahat Bali) |
-
-### 3. 12 Tema Papan Daerah, Musiman & Fantasi Sesuai Rarity
-- **Gratis sejak awal**: `Peta Nusantara`, `Bali Senja Keemasan`, `Semarak 17 Agustus`.
-- **Common & Rare**: `Yogyakarta Batik Malam`, `Musim Hujan Tropis`, `Ranah Minang`, `Ramadan & Lentera Lebaran`.
-- **Epic, Legendary & Mythic**: `Raja Ampat Bahari`, `Imlek Lampion Emas`, `Natal & Kembang Api`, `Orbit Nusantara (Luar Angkasa)`, `Keraton Dongeng Nusantara (Mythic)`.
-
-### 4. Ekonomi Grinding Koin & Diamond (100% Gratis)
-| Peringkat Match | Hadiah Koin | Hadiah Diamond | XP Akun |
-| --- | --- | --- | --- |
-| **Juara 1 (Juragan Utama)** | +500 Koin | +25 Diamond | +150 XP |
-| **Juara 2 (Saudagar)** | +320 Koin | +12 Diamond | +100 XP |
-| **Juara 3 (Pengusaha)** | +180 Koin | +6 Diamond | +70 XP |
-| **Juara 4 (Perintis)** | +90 Koin | +2 Diamond | +45 XP |
+1. **Arena 3D Low-Poly Interaktif (Modal Awal Rp 1.500.000)**:
+   - 32 petak kepulauan Nusantara (6 pulau, 4 Hub Transportasi, Gerbang Nusantara, Pos Ronda, Pot Gotong Royong, Tol Laut, Pajak Daerah, Festival sewa x2, Kartu Rezeki, Takdir & Simpan).
+   - Geser layar untuk putar papan 360 derajat, zoom in/out, ikuti pion, dan tap petak mana saja untuk melihat info Landmark & sewa.
+2. **Mode Bermain Lengkap (2 sampai 4 Pemain)**:
+   - **Vs Bot AI (Mudah / Sedang / Jago)** untuk grinding Koin & Diamond kapan saja (pengali hingga 1,35x).
+   - **Mabar Lokal 4 Pemain** bergantian di satu HP tanpa kuota.
+   - **Room Pribadi Online (Neon Cloud)** dengan kode 6 huruf & tombol undang langsung ke **WhatsApp**.
+3. **12 Karakter Playable: Fabel Indonesia, Dedemit Kocak & Pahlawan Nusantara**:
+   - **Fabel**: Si Cili (Maskot Kancil Juragan), Lutung Kasarung, Garuda Saka, Timun Mas.
+   - **Dedemit Nusantara (Imut & Ramah Semua Umur)**: Bang Poci (Pocong Kocak), Neng Melati (Kuntilanak Wangi), Yul Juragan (Tuyul Pemburu Koin), Mbah Gendru (Penjaga Beringin).
+   - **Pahlawan**: Aji, Laras, Daeng, Kirana.
+   - Semua karakter punya Pasif + Skill Aktif + upgrade Power-Up **Level 1 sampai 5**!
+4. **12 Tema Papan Berbasis Rarity**:
+   - **Gratis di awal**: `Peta Nusantara`, `Bali Senja Keemasan`, `Semarak 17 Agustus`.
+   - **Buka dengan Koin & Diamond**: `Yogyakarta Batik Malam`, `Musim Hujan Tropis` (Common), `Ranah Minang`, `Ramadan & Lebaran` (Rare), `Raja Ampat Bahari`, `Imlek Lampion Emas`, `Natal & Kembang Api` (Epic), `Orbit Nusantara` (Legendary), `Keraton Dongeng` (Mythic).
+5. **100% Gratis dengan Hadiah Grinding Juara 1-4**:
+   - **Juara 1**: +500 Koin & +25 Diamond | **Juara 2**: +320K / +12D | **Juara 3**: +180K / +6D | **Juara 4**: +90K / +2D.
 
 ---
 
-## Galeri Maskot, Poster Showcase & Video Promosi
+## Galeri Maskot, Poster Showcase & 3 Video Promosi
 
-Seluruh aset promosi tersusun rapi di dalam folder [`media-showcase/`](./media-showcase/):
+Seluruh aset media tersimpan rapi di folder [`media-showcase/`](./media-showcase/):
 
 <div align="center">
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="./media-showcase/mascot/mascot-cili-main.png" alt="Maskot Si Cili" width="240" /><br />
+      <img src="./media-showcase/mascot/mascot-cili-main.png" alt="Maskot Si Cili" width="230" /><br />
       <b>Maskot Resmi: Si Cili</b><br />
       <sub>Kancil Juragan 3D Low-Poly</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./media-showcase/images/hero-portrait/juragan-nusantara-portrait-9x16.png" alt="Portrait Showcase" width="180" /><br />
-      <b>Hero Showcase Portrait (9:16)</b><br />
-      <sub>Pengenalan Aplikasi & Si Cili</sub>
+      <img src="./media-showcase/images/hero-portrait/juragan-nusantara-portrait-9x16.png" alt="Hero Portrait Showcase" width="175" /><br />
+      <b>Showcase Portrait (9:16)</b><br />
+      <sub>Pengenalan Aplikasi & Maskot</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./media-showcase/images/ig-tiktok-features/02-karakter-fabel-dedemit.png" alt="Karakter Fabel dan Dedemit" width="180" /><br />
+      <img src="./media-showcase/images/ig-tiktok-features/02-karakter-fabel-dedemit.png" alt="Karakter Fabel & Dedemit" width="175" /><br />
       <b>IG/TikTok Fitur Karakter</b><br />
       <sub>Fabel & Dedemit Nusantara</sub>
     </td>
@@ -124,47 +108,35 @@ Seluruh aset promosi tersusun rapi di dalam folder [`media-showcase/`](./media-s
 </table>
 </div>
 
-### Daftar Video Promosi (Narasi Laki-Laki Indonesia Santai + Maskot Si Cili)
-- **[Video 1: Intro Juragan Nusantara (Landscape 16:9)](./media-showcase/videos/01-intro-juragan-nusantara.mp4)** | [Poster](./media-showcase/videos/posters/01-intro-poster.jpg)
-- **[Video 2: Karakter Fabel & Dedemit Kocak (IG/TikTok 9:16)](./media-showcase/videos/02-karakter-fabel-dedemit.mp4)** | [Poster](./media-showcase/videos/posters/02-karakter-poster.jpg)
-- **[Video 3: Gratis 100%, Mabar 4P & Tema Rarity Mythic (IG/TikTok 9:16)](./media-showcase/videos/03-tema-mabar-grinding.mp4)** | [Poster](./media-showcase/videos/posters/03-tema-poster.jpg)
-- **[Teks Caption Siap Posting IG/TikTok (`share-copy.md`)](./media-showcase/videos/share-copy.md)**
+- **[Video 1: Intro Juragan Nusantara (16:9 Landscape)](./media-showcase/videos/01-intro-juragan-nusantara.mp4)** | [Poster](./media-showcase/videos/posters/01-intro-poster.jpg)
+- **[Video 2: Karakter Fabel & Dedemit Kocak (9:16 IG/TikTok)](./media-showcase/videos/02-karakter-fabel-dedemit.mp4)** | [Poster](./media-showcase/videos/posters/02-karakter-poster.jpg)
+- **[Video 3: Gratis 100%, Mabar 4P & Tema Mythic (9:16 IG/TikTok)](./media-showcase/videos/03-tema-mabar-grinding.mp4)** | [Poster](./media-showcase/videos/posters/03-tema-poster.jpg)
+- **[Teks Caption Siap Upload (`share-copy.md`)](./media-showcase/videos/share-copy.md)**
 
 ---
 
 ## Cara Instal di HP Android (.APK)
 
-1. Buka folder [`releases/`](./releases/) lalu unduh **[`JuraganNusantara-v1.0.0.apk`](./releases/JuraganNusantara-v1.0.0.apk)**.
-2. Tap file `.apk` di ponsel Android, izinkan *"Instal dari sumber tidak dikenal"* bila diminta.
-3. Jalankan **Juragan Nusantara** (ikon Si Cili) dan langsung main offline (Vs Bot / Mabar Lokal 4 Pemain) atau online!
+1. Unduh file Release APK yang sudah ditandatangani (V1+V2+V3): **[`releases/JuraganNusantara-v1.0.0.apk`](./releases/JuraganNusantara-v1.0.0.apk)**.
+2. Tap file `.apk` di HP Android, izinkan *"Instal aplikasi dari sumber ini"* jika diminta.
+3. Buka **Juragan Nusantara** (ikon Si Cili). Langsung bisa dimainkan di Android 7.0 sampai Android 16 secara offline maupun online!
 
 ---
 
-## Menjalankan Secara Lokal & Setup Neon Postgres
+## Build dari Source Code (Android Studio / CLI)
 
 ```bash
-# 1. Instal dependensi
-npm install
+# Jalankan Unit Test Kotlin
+./gradlew testDebugUnitTest
 
-# 2. Salin template env dan isi connection string Neon (atau jalankan `neon deploy`)
-cp .env.example .env.local
+# Build APK Debug
+./gradlew assembleDebug
 
-# 3. Jalankan migrasi tabel Neon Lakebase Postgres
-npm run db:migrate
+# Build APK Release (signed jika keystore.properties tersedia)
+./gradlew assembleRelease
 
-# 4. Build production (client + server) dan jalankan
-npm run build
-npm start
-
-# 5. Jalankan unit test engine game
-npm test
-```
-
-Untuk membangun ulang Android `.apk` setelah mengubah kode:
-
-```bash
-npm run android:sync
-cd android && ./gradlew assembleDebug
+# Deploy ulang backend Neon Functions (opsional)
+neon deploy
 ```
 
 ---
@@ -173,23 +145,20 @@ cd android && ./gradlew assembleDebug
 
 ```text
 JuraganNusantara - Game/
-├── PRD — Juragan Nusantara (Game Board Indonesia).md   # PRD v1.0 Lengkap
-├── docs/                                               # DESIGN.md & ARCHITECTURE.md
-├── src/                                                # Frontend React + Three.js 3D + GSAP + Motion + Lenis
-│   ├── data/                                           # 32 Petak, 12 Karakter, 12 Tema, Kartu Bonus
-│   ├── engine/                                         # Game Engine + Bot AI + Vitest Tests
-│   ├── components/                                     # BoardScene3D, HeroDiorama3D, GameArena, Sections
-│   └── lib/                                            # Klien API Neon Postgres + Offline Fallback
-├── server/                                             # Express 5 API + Neon Postgres Pool & Migrasi
-├── android/                                            # Proyek Android Capacitor + Gradle
-├── releases/                                           # JuraganNusantara-v1.0.0.apk (Siap Instal)
-├── media-showcase/                                     # Folder rapi seluruh hasil generate media
-│   ├── mascot/                                         # Maskot Si Cili (main & transparent cutout)
-│   ├── images/
-│   │   ├── hero-landscape/                             # Showcase 16:9
-│   │   ├── hero-portrait/                              # Showcase 9:16
-│   │   └── ig-tiktok-features/                         # 4 Kartu Fitur IG/TikTok (9:16)
-│   └── videos/                                         # 3 Video Promosi MP4 + posters/ + share-copy.md
+├── app/                                                # 100% Pure Kotlin + Jetpack Compose Android App
+│   ├── src/main/java/id/juragannusantara/app/
+│   │   ├── data/                                       # GameData (32 petak, 12 karakter, 12 tema), ProfileStore, NeonApiClient
+│   │   ├── engine/                                     # GameEngine + Bot AI + JuraganViewModel
+│   │   └── ui/
+│   │       ├── canvas3d/                               # Native 3D Low-Poly Engine (Board3DCanvas & HeroDiorama3DCanvas)
+│   │       ├── screens/                                # Home, Arena, Roster, Themes, Mabar
+│   │       └── theme/                                  # Nusantara Royal Material 3 Theme & Shimmer/SplitWord Motion
+│   ├── src/main/res/                                   # Adaptive Mascot Icons & WebP Drawables
+│   └── src/test/                                       # Kotlin JUnit Tests
+├── backend/index.ts                                    # Serverless Neon Function API (Hono + pg Pool)
 ├── neon.ts                                             # Neon Infrastructure-as-Code config
-└── capacitor.config.ts                                 # Konfigurasi Android Capacitor
+├── releases/JuraganNusantara-v1.0.0.apk                # Release Signed Android APK siap instal
+├── media-showcase/                                     # Maskot, Showcase Landscape/Portrait, 4 Kartu IG/TikTok & 3 Video MP4
+├── docs/                                               # DESIGN.md & ARCHITECTURE.md
+└── PRD — Juragan Nusantara (Game Board Indonesia).md   # PRD v1.0 Lengkap
 ```
